@@ -22,4 +22,4 @@ A collection of my software testing work as I start my career in QA. I'm adding 
 [Add the site you choose on Sunday]
 
 ## About me
-I'm a Computer Science graduate (UTEP, December 2024) focused on entry-level QA roles. Find me on [LinkedIn](add your URL).
+I'm a Computer Science graduate (UTEP, December 2024) focused on entry-level QA roles. Find me on www.linkedin.com/in/kimberlykocian7
